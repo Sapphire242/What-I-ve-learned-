@@ -16,7 +16,6 @@ Light/Dark mode toggle for modern styling.
 
 Clean design with gradients, animations, and responsive layout.
 
+<img width="1353" height="704" alt="Screenshot 2026-01-30 102630" src="https://github.com/user-attachments/assets/db8f9b47-8ab6-43a2-9d7a-4976bf68adb4" />
 
-![My Learning Showcase](<img width="1353" height="704" alt="Screenshot 2026-01-30 102630" src="https://github.com/user-attachments/assets/c7a23be3-9b86-49c3-9133-f671d5506bc4" />
-)
 
